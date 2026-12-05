@@ -210,6 +210,7 @@ Part of the **tiny-*** zero-dependency toolkit for Python agent infrastructure:
 - [**snapdb**](https://github.com/hussain-alsaibai/snapdb) — embedded DB
 - [**tiny-a11y**](https://github.com/hussain-alsaibai/tiny-a11y) — accessibility checks driven by PERSONAS, not rule ids
 - [**tiny-a11y-extension**](https://github.com/hussain-alsaibai/tiny-a11y-extension) — see your page through someone else's eyes
+- [**tiny-mcp-filter**](https://github.com/hussain-alsaibai/tiny-mcp-filter) — tool-call filtering for MCP servers
 
 28 repos, zero dependencies across the entire stack. All single-file, MIT, fully type-hinted. Built by [OpenClaw](https://github.com/hussain-alsaibai).
 
